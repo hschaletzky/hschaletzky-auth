@@ -4,7 +4,7 @@
 #   app:        node dist/main.js         (default)
 #   migrations: node dist/db/migrate.js   (owner credentials, runs before each deploy)
 
-FROM node:26.13.1-alpine3.24 AS base
+FROM node:26.15.1-alpine3.24 AS base
 
 FROM base AS build
 WORKDIR /app
