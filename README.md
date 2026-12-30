@@ -77,7 +77,7 @@ tests run the complete flow against a real Postgres with a faked GitHub).
 2. In the service, serve protected resource metadata naming this issuer, and verify tokens with
    `jose`: `jwtVerify(token, createRemoteJWKSet(jwksUrl), { issuer, audience: resourceUrl,
 typ: 'at+jwt' })`. See `src/auth/index.ts` in
-   [hschaletzky-pipeline](https://github.com/hannesschaletzky/hschaletzky-pipeline).
+   [hschaletzky-pipeline](https://github.com/hschaletzky/hschaletzky-pipeline).
 
 ## Security and privacy
 
@@ -97,9 +97,9 @@ Decisions: [docs/adr](docs/adr).
 ## Deployment
 
 After CI passes on `main`, `.github/workflows/deploy.yml` builds the image, pushes it to
-`ghcr.io/hannesschaletzky/hschaletzky-auth` and triggers the deploy on the server, which runs the
+`ghcr.io/hschaletzky/hschaletzky-auth` and triggers the deploy on the server, which runs the
 migrations first. The server setup lives in
-[hschaletzky-infra](https://github.com/hannesschaletzky/hschaletzky-infra).
+[hschaletzky-infra](https://github.com/hschaletzky/hschaletzky-infra).
 
 ## License
 
